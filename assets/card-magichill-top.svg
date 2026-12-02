@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="204" viewBox="0 0 420 204" role="img" aria-label="MagiChill">
+<defs>
+<radialGradient id="g" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(48 30) scale(330 190)">
+<stop offset="0" stop-color="#F5B83D" stop-opacity=".22"/><stop offset="1" stop-color="#F5B83D" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect x="1" y="1" width="418" height="202" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<rect x="1" y="1" width="418" height="202" rx="16" fill="url(#g)"/>
+<rect x="24" y="24" width="48" height="48" rx="12" fill="#F5B83D" fill-opacity=".14" stroke="#F5B83D" stroke-opacity=".6"/>
+<g transform="translate(0 0)"><path d="M58 33L44 47" stroke="#F5B83D" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M58 33l3-4" stroke="#F5B83D" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M39 46l10 10" stroke="#F5B83D" stroke-width="3" stroke-linecap="round"/>
+<path d="M44 51l-8 8" stroke="#F5B83D" stroke-width="3.2" stroke-linecap="round"/>
+<circle cx="35" cy="60" r="2.6" fill="#F5B83D"/></g>
+<text x="88" y="42" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.6" fill="#8b949e">RPG POR TURNOS</text>
+<text x="88" y="68" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" fill="#F5B83D">MagiChill</text>
+<line x1="24" y1="96" x2="396" y2="96" stroke="#30363d"/>
+<text font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" fill="#c9d1d9"><tspan x="24" y="124">RPG medieval com motor de batalha</tspan><tspan x="24" y="145">determinístico separado da interface.</tspan></text>
+<text x="24" y="180" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#8b949e">React · JavaScript · Vitest</text>
+</svg>
