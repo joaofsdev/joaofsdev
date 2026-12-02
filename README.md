@@ -1,28 +1,29 @@
-# João Francisco da Silva
+<img align="right" src="https://komarev.com/ghpvc/?username=joaofsdev&color=orange&style=flat-square" alt="views"/>
 
-**Desenvolvimento Full Stack · Java, Spring Boot, React e TypeScript**
+<h1 align="left">
+<a href="https://www.linkedin.com/in/joaofsdev/">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1000&color=FF7A1A&width=560&lines=Jo%C3%A3o+Francisco+%F0%9F%91%8B;Backend+Software+Engineer;Java+%C2%B7+Spring+Boot+%C2%B7+Applied+AI" alt="Typing SVG" />
+</a>
+</h1>
 
-Sou estagiário de desenvolvimento na SoftExpert e estudante de Engenharia de Software na Católica SC, em Joinville. No estágio, trabalho com indexação e busca de documentos usando Spring Boot e Elasticsearch/OpenSearch, incluindo processamento em lote e integração de resumos de busca com IA.
+> **Engenheiro de Software Backend.** Trabalho com Java e Spring Boot num produto SaaS usado por mais de 3 mil clientes, com jobs assíncronos, concorrência, observabilidade com OpenTelemetry e busca com OpenSearch. Hoje estou na Central de Tarefas da SoftExpert e estudo IA aplicada, de RAG a evals, para colocar LLM em produção do jeito certo.
 
-## Projeto em destaque
+<p align="left">
+<a href="https://www.linkedin.com/in/joaofsdev/" title="LinkedIn"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:joao.franciscos047@gmail.com" title="Gmail"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+</p>
 
-[**Batalha Naval**](https://github.com/joaofsdev/batalhanaval) é um jogo multiplayer em tempo real que desenvolvi com Java, Spring Boot, React e WebSocket. Na primeira versão, o servidor valida os turnos e mantém o tabuleiro do adversário oculto. O projeto também inclui observabilidade e testes de carga.
+<p align="left">
+<img src="https://img.shields.io/badge/Backend-FF7A1A?style=flat-square&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Applied%20AI-05122A?style=flat-square&logo=openai&logoColor=orange"/>
+<img src="https://img.shields.io/badge/Observability-425CC7?style=flat-square&logo=opentelemetry&logoColor=white"/>
+</p>
 
-Estou planejando uma nova implementação do jogo, do zero, com Java, Spring Boot e React com TypeScript.
+## 🛠️ Languages & Tools
 
-## Stack
-
-<div align="center">
-
-**Backend** <br>
-<img src="https://skillicons.dev/icons?i=java,spring,nodejs,ts,php,postgres,mysql,redis&theme=dark" height="44" alt="Backend" />
-
-**Frontend** <br>
-<img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,html,css&theme=dark" height="44" alt="Frontend" />
-
-**Infra e ferramentas** <br>
-<img src="https://skillicons.dev/icons?i=docker,githubactions,grafana,prometheus,elasticsearch,vercel,git&theme=dark" height="44" alt="Infra" />
-
-</div>
-
-[LinkedIn](https://www.linkedin.com/in/joaofsdev/) · [Portfólio](https://joaofsdev.github.io/portfolio/)
+<p align="center">
+<a href="https://skillicons.dev">
+<img src="https://skillicons.dev/icons?i=java,spring,php,py,fastapi,postgres,mysql,elasticsearch,aws,docker,githubactions,gitlab,grafana,prometheus,linux,git,react,nodejs" />
+</a>
+</p>
