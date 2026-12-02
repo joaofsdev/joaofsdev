@@ -16,7 +16,7 @@
 <p align="left">
 <img src="https://img.shields.io/badge/Backend-FF7A1A?style=flat-square&logo=springboot&logoColor=white"/>
 <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Applied%20AI-05122A?style=flat-square&logo=openai&logoColor=orange"/>
+<img src="https://img.shields.io/badge/Applied%20AI-7C3AED?style=flat-square&logo=anthropic&logoColor=white"/>
 <img src="https://img.shields.io/badge/Observability-425CC7?style=flat-square&logo=opentelemetry&logoColor=white"/>
 </p>
 
