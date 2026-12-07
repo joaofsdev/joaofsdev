@@ -16,7 +16,7 @@
 <p align="left">
 <img src="https://img.shields.io/badge/Backend-FF7A1A?style=flat-square&logo=springboot&logoColor=white"/>
 <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Applied%20AI-05122A?style=flat-square&logo=openai&logoColor=orange"/>
+<img src="https://img.shields.io/badge/Applied%20AI-7C3AED?style=flat-square&logo=anthropic&logoColor=white"/>
 <img src="https://img.shields.io/badge/Observability-425CC7?style=flat-square&logo=opentelemetry&logoColor=white"/>
 </p>
 
@@ -26,4 +26,12 @@
 <a href="https://skillicons.dev">
 <img src="https://skillicons.dev/icons?i=java,spring,php,py,fastapi,postgres,mysql,elasticsearch,aws,docker,githubactions,gitlab,grafana,prometheus,linux,git,react,nodejs" />
 </a>
+</p>
+
+## 🚀 Featured Projects
+
+<p align="center">
+<a href="https://github.com/joaofsdev/slotguard" title="SlotGuard"><img src="assets/card-slotguard-top.svg" width="48%" align="top" alt="SlotGuard — API de agendamento: 50 reservas simultâneas no mesmo horário, exatamente 1 confirmada"/></a>
+<br/>
+<a href="https://slotguard-bygh.onrender.com/" title="Testar a API do SlotGuard"><img src="assets/card-slotguard-app.svg" width="24%" align="top" alt="Testar a API do SlotGuard"/></a><a href="https://github.com/joaofsdev/slotguard" title="Repositório do SlotGuard"><img src="assets/card-slotguard-site.svg" width="24%" align="top" alt="Repositório do SlotGuard"/></a>
 </p>
