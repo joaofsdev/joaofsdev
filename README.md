@@ -1,6 +1,6 @@
 <h1 align="left">
 <a href="https://www.linkedin.com/in/joaofsdev/">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1000&color=FF7A1A&width=560&lines=Jo%C3%A3o+Francisco+%F0%9F%91%8B;Backend+Software+Engineer;Java+%C2%B7+Spring+Boot+%C2%B7+Applied+AI" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1000&color=FF7A1A&width=560&lines=Jo%C3%A3o+Francisco+%F0%9F%91%8B;Backend+Software+Engineer;+Spring+Boot+%C2%B7+Applied+AI" alt="Typing SVG" />
 </a>
 </h1>
 
