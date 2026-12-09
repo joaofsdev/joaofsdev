@@ -33,11 +33,3 @@
 <p align="center">
 <a href="https://github.com/joaofsdev/slotguard" title="SlotGuard"><img src="assets/card-slotguard-top.svg" width="48%" align="top" alt="SlotGuard — scheduling API: 50 concurrent bookings for the same slot, exactly 1 confirmed"/></a>
 </p>
-
-| Project | What it shows | Stack |
-|---|---|---|
-| [**SlotGuard**](https://github.com/joaofsdev/slotguard) · [live API](https://slotguard-bygh.onrender.com/) | Scheduling API that confirms exactly one of 50 concurrent bookings for the same slot | Java 21, Spring Boot, PostgreSQL, RabbitMQ, OpenTelemetry, Testcontainers |
-| [**Batalha Naval**](https://github.com/joaofsdev/batalhanaval) | Real-time multiplayer game, 100% server-authoritative, with CI and load tests | Spring Boot, WebSocket (STOMP), React, PostgreSQL, Docker |
-| [**Loja Assíncrona**](https://github.com/joaofsdev/loja-assincrona) | Event-driven e-commerce backend with async order processing | Java 21, Spring Boot, JPA, OpenAPI |
-| [**NotifyFlow**](https://github.com/joaofsdev/notifyflow) | Notifications off the request path with queues, retry, caching and rate limiting | Spring Boot, RabbitMQ, Redis, Docker |
-| [**usevs Store**](https://github.com/joaofsdev/Usevsstore) | Streetwear catalog for a local store in Joinville, with admin panel and E2E tests | React, Hono, Turso/Drizzle, Vercel |
